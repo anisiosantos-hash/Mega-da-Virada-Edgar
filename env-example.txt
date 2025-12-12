@@ -1,0 +1,18 @@
+# Variáveis do Firebase
+# Copie este arquivo para .env.local e preencha com suas credenciais
+
+NEXT_PUBLIC_FIREBASE_API_KEY=AIzaSyCGXwT1KkZ2Haaxt9jV-sRT1zarRR9NuyI
+NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=mega-bolao-edgar.firebaseapp.com
+NEXT_PUBLIC_FIREBASE_PROJECT_ID=mega-bolao-edgar
+NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=mega-bolao-edgar.firebasestorage.app
+NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=615866682764
+NEXT_PUBLIC_FIREBASE_APP_ID=1:615866682764:web:2dc8be2ea24c2ff8705aa9
+NEXT_PUBLIC_FIREBASE_MEASUREMENT_ID=G-XT9G8GCCNB
+
+# Configurações da Aplicação
+NEXT_PUBLIC_ADMIN_PASSWORD=megavirada2025
+NEXT_PUBLIC_PIX_KEY=seu-email@example.com
+
+# Alterações necessárias:
+# 1. Substitua NEXT_PUBLIC_PIX_KEY com sua chave PIX real
+# 2. Se quiser alterar senha admin, mude NEXT_PUBLIC_ADMIN_PASSWORD
